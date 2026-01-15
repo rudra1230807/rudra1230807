@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Rudrapratap Paghal👋
 
-<!--
-**rudra1230807/rudra1230807** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 2nd Year Computer Science (AI) Student  
+💻 Python | Arduino | Data Science| Machine Learning | Web Basics  
+🔧 Interested in solving real-world problems using technology  
 
-Here are some ideas to get you started:
+### 🚀 Projects
+- 🐶 Automatic Dog Feeder with Health Monitoring System
+- 🌾 Farmer Help Portal (Web Application)
+- 📊 Python Data Analysis Assignments & Mini Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Skills
+- Python
+- Pandas, NumPy, matplotlib,Seaborn
+- Arduino & Sensors
+- HTML, CSS, javascript
+- Git & GitHub
+
+### 📫 Connect with me
+- LinkedIn: (https://www.linkedin.com/in/rudrapratap-paghal-82b147296/)
